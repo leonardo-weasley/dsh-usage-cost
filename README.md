@@ -2,7 +2,10 @@
 
 DeepSeek Harness（DSH）插件：在输入框下方的「Token 用量」胶囊里增加一栏「已用额度」，并在左侧边栏「用量价格」页管理模型单价、查看消费汇总。所有数据只留在本机，不发起任何外部网络请求。
 
-[English](README.en.md)
+[English](README.en.md) · [GitHub 仓库](https://github.com/leonardo-weasley/dsh-usage-cost)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.1-4D6BFE.svg)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## 功能
 
@@ -22,17 +25,20 @@ DeepSeek Harness（DSH）插件：在输入框下方的「Token 用量」胶囊�
 
 ## 安装
 
-安装 GitHub 仓库（上传后把 `<owner>/<repo>` 换成你的地址）：
+直接安装 GitHub 仓库：
 
 ```bash
-dsh plugin --profile <profile> add github:<owner>/<repo>
+dsh plugin --profile <profile> add github:leonardo-weasley/dsh-usage-cost
 ```
 
-或安装本地目录（在本目录的上一级执行）：
+本地开发安装：
 
 ```bash
-dsh plugin --profile <profile> add ./plugin_upload
+git clone https://github.com/leonardo-weasley/dsh-usage-cost
+dsh plugin --profile <profile> add ./dsh-usage-cost
 ```
+
+（第二条命令在克隆出的 `dsh-usage-cost` 目录的上一级执行。）
 
 安装后在插件页确认 `usage-cost` 已启用，重启 / 刷新 DSH。之后：
 

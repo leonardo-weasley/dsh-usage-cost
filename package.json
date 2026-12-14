@@ -1,10 +1,20 @@
 {
   "name": "@local/dsh-usage-cost",
   "version": "1.0.0",
-  "private": true,
   "license": "MIT",
   "type": "module",
   "description": "Adds a used-quota section with estimated session cost and manually configured per-model prices to the Token usage popover.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonardo-weasley/dsh-usage-cost.git"
+  },
+  "homepage": "https://github.com/leonardo-weasley/dsh-usage-cost#readme",
+  "bugs": {
+    "url": "https://github.com/leonardo-weasley/dsh-usage-cost/issues"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

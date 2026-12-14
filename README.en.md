@@ -2,7 +2,10 @@
 
 A DeepSeek Harness (DSH) plugin that adds a **Used quota** section to the Token usage popover (estimated session cost split by model, plus the current model's four prices) and a **Usage prices** page in the sidebar with a spend dashboard and a price table. Everything stays on this machine; the plugin makes no external network calls.
 
-[中文](README.md)
+[中文](README.md) · [GitHub repository](https://github.com/leonardo-weasley/dsh-usage-cost)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.1-4D6BFE.svg)](https://github.com/deepseek-ai/deepseek-harness)
 
 ## Features
 
@@ -22,17 +25,20 @@ A DeepSeek Harness (DSH) plugin that adds a **Used quota** section to the Token 
 
 ## Installation
 
-From GitHub (replace `<owner>/<repo>` after uploading):
+Install straight from GitHub:
 
 ```bash
-dsh plugin --profile <profile> add github:<owner>/<repo>
+dsh plugin --profile <profile> add github:leonardo-weasley/dsh-usage-cost
 ```
 
-Or install this local directory (run from the folder that contains `plugin_upload`):
+Local development install:
 
 ```bash
-dsh plugin --profile <profile> add ./plugin_upload
+git clone https://github.com/leonardo-weasley/dsh-usage-cost
+dsh plugin --profile <profile> add ./dsh-usage-cost
 ```
+
+(The second command runs from the parent of the cloned `dsh-usage-cost` directory.)
 
 After installing, confirm `usage-cost` is enabled in Plugins and restart / refresh DSH. Then:
 
