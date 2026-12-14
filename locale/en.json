@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Usage cost meter",
+    "description": "Adds a used-quota section to the Token usage popover: estimated session cost split by model plus the current model's prices per 1M tokens. A sidebar Usage prices page manages the table by hand or JSON import.",
+    "detail": "docs/DETAIL.md"
+  }
+}
